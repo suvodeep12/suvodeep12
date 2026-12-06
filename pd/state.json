@@ -1,10 +1,20 @@
 {
-  "round": 0,
+  "round": 1,
   "lastMove": "cooperate",
-  "lastPlayer": null,
-  "crowd": 0,
-  "readme": 0,
-  "cooperations": 0,
+  "lastPlayer": "suvodeep12",
+  "crowd": 3,
+  "readme": 3,
+  "cooperations": 1,
   "defections": 0,
-  "history": []
+  "history": [
+    {
+      "round": 1,
+      "player": "suvodeep12",
+      "move": "cooperate",
+      "readmeMove": "cooperate",
+      "you": 3,
+      "readme": 3,
+      "at": "2026-12-06T10:03:01.598Z"
+    }
+  ]
 }

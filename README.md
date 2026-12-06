@@ -35,7 +35,15 @@ This README plays **Tit-for-Tat** against everyone who visits: it copies whateve
 
 | Rounds | Crowd score | README score | Cooperation rate |
 |---|---|---|---|
-| 0 | 0 | 0 | 100% |
+| 1 | 3 | 3 | 100% |
+
+<details><summary>Recent rounds</summary>
+
+| # | Player | Played | README played | Points (you – README) |
+|---|---|---|---|---|
+| 1 | [@suvodeep12](https://github.com/suvodeep12) | 🤝 Cooperate | 🤝 Cooperate | 3 – 3 |
+
+</details>
 <!-- PD:END -->
 
 <sub>It runs on GitHub Actions ([source](.github/pd/pd.mjs)). The banner above is a real frame from a [spatial prisoner's dilemma](https://en.wikipedia.org/wiki/Prisoner%27s_dilemma), my favourite rabbit hole.</sub>
