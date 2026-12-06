@@ -49,7 +49,7 @@ export function renderBoard(s) {
 		START,
 		`**The next visitor faces: ${ICON[s.lastMove]}**`,
 		'',
-		`<a href="${link('cooperate')}"><img alt="Cooperate" src="https://img.shields.io/badge/%F0%9F%A4%9D-Cooperate-2ea44f?style=for-the-badge"></a> <a href="${link('defect')}"><img alt="Defect" src="https://img.shields.io/badge/%F0%9F%97%A1%EF%B8%8F-Defect-cf222e?style=for-the-badge"></a>`,
+		`<a href="${link('cooperate')}"><img alt="Cooperate" src="https://img.shields.io/badge/Cooperate-2ea44f?style=for-the-badge"></a> <a href="${link('defect')}"><img alt="Defect" src="https://img.shields.io/badge/Defect-cf222e?style=for-the-badge"></a>`,
 		'',
 		`| Rounds | Crowd score | README score | Cooperation rate |`,
 		`|---|---|---|---|`,

@@ -31,7 +31,7 @@ This README plays **Tit-for-Tat** against everyone who visits: it copies whateve
 <!-- PD:START -->
 **The next visitor faces: 🤝 Cooperate**
 
-<a href="https://github.com/suvodeep12/suvodeep12/issues/new?title=pd%7Ccooperate&body=Press+%22Create%22+to+play.+The+scoreboard+updates+within+a+minute."><img alt="Cooperate" src="https://img.shields.io/badge/%F0%9F%A4%9D-Cooperate-2ea44f?style=for-the-badge"></a> <a href="https://github.com/suvodeep12/suvodeep12/issues/new?title=pd%7Cdefect&body=Press+%22Create%22+to+play.+The+scoreboard+updates+within+a+minute."><img alt="Defect" src="https://img.shields.io/badge/%F0%9F%97%A1%EF%B8%8F-Defect-cf222e?style=for-the-badge"></a>
+<a href="https://github.com/suvodeep12/suvodeep12/issues/new?title=pd%7Ccooperate&body=Press+%22Create%22+to+play.+The+scoreboard+updates+within+a+minute."><img alt="Cooperate" src="https://img.shields.io/badge/Cooperate-2ea44f?style=for-the-badge"></a> <a href="https://github.com/suvodeep12/suvodeep12/issues/new?title=pd%7Cdefect&body=Press+%22Create%22+to+play.+The+scoreboard+updates+within+a+minute."><img alt="Defect" src="https://img.shields.io/badge/Defect-cf222e?style=for-the-badge"></a>
 
 | Rounds | Crowd score | README score | Cooperation rate |
 |---|---|---|---|
