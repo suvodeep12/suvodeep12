@@ -1,0 +1,44 @@
+name: Prisoner's dilemma
+
+on:
+  issues:
+    types: [opened]
+
+# One round at a time, so state.json never races.
+concurrency:
+  group: pd
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  play:
+    if: startsWith(github.event.issue.title, 'pd|')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - id: game
+        run: node .github/pd/pd.mjs
+        env:
+          # Untrusted input goes through env, never interpolated into the script.
+          TITLE: ${{ github.event.issue.title }}
+          PLAYER: ${{ github.event.issue.user.login }}
+          COMMENT_PATH: ${{ runner.temp }}/comment.md
+
+      - if: steps.game.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "pd: round ${{ steps.game.outputs.round }}"
+          git push
+
+      - run: |
+          gh issue comment "$NUMBER" --body-file "$RUNNER_TEMP/comment.md"
+          gh issue close "$NUMBER"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.issue.number }}

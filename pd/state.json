@@ -1,0 +1,10 @@
+{
+  "round": 0,
+  "lastMove": "cooperate",
+  "lastPlayer": null,
+  "crowd": 0,
+  "readme": 0,
+  "cooperations": 0,
+  "defections": 0,
+  "history": []
+}
