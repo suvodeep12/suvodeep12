@@ -7,7 +7,7 @@
 
 I'm a **full-stack engineer** who likes software that keeps your data on your device, and the occasional microcontroller that talks to my air conditioner.
 
-By day I work at **AWC Software** on a Java backend, Python ML services and a React frontend (that code lives elsewhere). This account is my own work.
+By day I work on a Java backend, Python ML services and a React frontend (that code lives elsewhere). This account is my own work.
 
 **[Portfolio](https://suvodeep12.github.io)** · **[LinkedIn](https://www.linkedin.com/in/suvodeepghosh)** · **[Email](mailto:suvodeepg@gmail.com)**
 
